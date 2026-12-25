@@ -28,7 +28,7 @@ button,summary,a{font:inherit;color:inherit}button{padding:0;background:none;bor
 .language span{font-family:var(--sans)}
 .language .ico{width:18px;height:18px}
 .iconbutton{width:45px;flex-shrink:0}
-.hero-copy{width:51.5vw;text-align:center;animation:appear .75s cubic-bezier(.18,.71,.38,1) both}
+.hero-copy{width:51.5vw;text-align:center}
 @keyframes appear{from{opacity:0;transform:translateY(11px)}to{opacity:1;transform:translateY(0)}}
 .notice-type{color:var(--gold);font-size:clamp(1rem,1.38vw,1.6rem);gap:1.1rem;font-family:var(--serif);margin-bottom:clamp(1rem,3.4vh,2.8rem)}
 .notice-type:lang(en){text-transform:uppercase;letter-spacing:.19em;font-size:clamp(.88rem,1.2vw,1.25rem);font-weight:700}
